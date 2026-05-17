@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility Testing Report</title>
+    <style>
+        body {
+            font-family: 'Open Sans', Calibri, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: #fff;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        section {
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+        }
+        section h2 {
+            color: #4A4A4A;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #764ba2;
+            padding-bottom: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #764ba2;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        .screenshot img {
+            max-width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        video {
+            display: block;
+            margin: 10px auto;
+            max-width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            text-align: left;
+            padding: 10px;
+            background: #764ba2;
+            color: #fff;
+            margin-top: 20px;
+        }
+        footer h3 {
+            margin: 0 0 10px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        ol li {
+            margin-bottom: 10px;
+        }
+        a {
+            color: #764ba2;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Accessibility Testing Report</h1>
+    </header>
+
+
+    <section>
+               <h2>Introduction</h2>
+        <p>
+            The web page given to me was Breaking News, Latest News and Videos | CNN, on which I was asked to perform accessibilty test using Wave tool and Google Lighthouse.
+        </p>
+
+        <p>
+            Before starting the conformance test, I searched through the internet and also in our module unit 5.1 what is wave and google lighthouse and why is it used, following are brief description of each tool:
+        </p>
+
+        <p>
+            A Wave tool is a popular browser and works as an extension that automatically analyzes the webpage to check accessibility issues in it. It provides visual feedback and a detailed report of all the errors, alerts, and features that pass accessibility standards. 
+        </p>
+
+        <p>
+            A Google Lighthouse is a free, open-source tool that helps improve the quality of web pages by Auditing pages for performance, accessibility, SEO, providing quality scores and Offering suggestions for improvement.
+        </p>
+    </section>
+
+    <section>
+            <h2> Conformance Testing: </h2> 
+
+            <p>
+            After going through description of both tools, I began my  assignment by doing a compatibility test on the web page given to me. I did a compatibility test using Wave tool followed by Google Lighthouse. 
+            </p>
+
+            <h3>Video Demonstrations</h3>
+            <h4>WAVE Testing</h4>
+            <video controls>
+                <source src="Videos\2024-12-29 22-04-39.mkv" type="video/mp4">
+                <track src="videos/wave_captions.vtt" kind="captions" srclang="en" label="English">
+                <p>The video tag is not supported by your browser.</p>
+            </video>
+
+        <h4>Google Lighthouse Testing</h4>
+        <video controls>
+            <source src="Videos\2024-12-29 22-31-44.mkv">
+            <track src="videos/lighthouse_captions.vtt" kind="captions" srclang="en" label="English">
+            <p>The video tag is not supported by your browser.</p>
+        </video>
+
+    </section>
+
+
+    <section>
+        <h2>Critical Analysis of Test Results</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tool</th>
+                    <th>Errors</th>
+                    <th>Their affects</th>
+                    <th>Screenshot for Reference</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Google Lighthouse</td>
+                    <td>Links lack discernible names</td>
+                    <td>Links with unnamed makes it hard to understand their purpose for visually impaired users  .</td>
+                    <td class="screenshot"><img src="Screenshots\SC1.png" alt="Screenshot of Google Lighthouse issue: Links lack discernible names"></td>
+                </tr>
+                <tr>
+                    <td>Google Lighthouse</td>
+                    <td>Touch targets do not have sufficient size or spacing. tags</td>
+                    <td>Videos without captions can confuse users with hearing impairments and make it hard for them to understand the video's content.</td>
+                    <td class="screenshot"><img src="Screenshots\SC2.png" alt="Screenshot of Google Lighthouse issue: Missing captions in video tags"></td>
+                </tr>
+                <tr>
+                    <td>WAVE</td>
+                    <td>Spacer image missing alternative</td>
+                    <td>Spacers without alt text are ready by screen readers which may cause confusion and can cause interruptions while reading.</td>
+                    <td class="screenshot"><img src="Screenshots\SC3.png" alt="Screenshot of WAVE issue: Spacer image missing alternative"></td>
+                </tr>
+                <tr>
+                    <td>WAVE</td>
+                    <td>Missing alt attributes</td>
+                    <td>Images without alt attributes are inaccessible to screen readers.</td>
+                    <td class="screenshot"><img src="Screenshots\SC4.png"alt="Screenshot of WAVE issue: Missing alt attributes"></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Recommendations</h2>
+        <p> Here are thr priotized Actions: </p>
+        <ol>
+            <li>Add Descriptive Names to Links:
+                <ul>
+                    <li>Use meaningful text for &lt;a&gt; tags or aria-label.</li>
+                    <li>Example: Replace "Click here" with "Learn more about our services."</li>
+                </ul>
+            </li>
+            <li>Ensure touch targets are large enough:
+                <ul>
+                    <li>Provide enough space between touch targets to prevent accidental taps, making the interface more user-friendly.</li>
+                    <li>Example: Such as large buttons that are user friendly.</li>
+                </ul>
+            </li>
+            <li>Set the alternative text for the image to be empty or null.
+                <ul>
+                    <li>If the image is a spacer, use empty alternative text (alt="") or opt for CSS to manage positioning and layout instead of spacer images.</li>
+                    <li>Example: Use empty alt attributes.</li>
+                </ul>
+            </li>
+            <li>Every image must include an alt attribute:
+                <ul>
+                    <li>Every image must include an alt attribute. Without it, the image's content will be inaccessible to screen reader users or when the image fails to load.</li>
+                    <li>Example: Add descriptive alt text.</li>
+                </ul>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Discuss Issues</h2>
+        <p>Let us now discuss which error belongs to which category and why.</p>
+        <h3>Commercial Issues</h3>
+        <ul>
+            <li>Links Lacking Discernible Names: Poor navigation may lead to loss of customers or revenue.</li>
+            <li>Example: Websites with links labeled only as "Click here" to provide more information can confuse users and make it frustrating for them to understand the link's purpose.</li>
+
+        </ul>
+
+        <h3>Legal Issues</h3>
+        <ul>
+            <li>Links Without Accessible Names: Violates ADA and WCAG 2.1 guidelines.</li>
+        </ul>
+
+        <h3>Ethical Issues</h3>
+        <ul>
+        <p>Ethical issues involve understanding right and wrong, good and bad, and using this knowledge to make decisions in real-life situations. They occur when a person must choose between two morally undesirable options and can be classified as personal, professional, or social.</p>
+        <p><b>Example</b>: A typical example is when a company uses unethical methods to produce its products, including child labor, pollution, or hazardous working conditions. Customers and employees may not be aware of these practices, which can lead to harm. 
+        </p>
+        </ul>
+
+        <h3>Professional Issues</h3>
+        <ul>
+            <li>Adhering to Standards: Reflects professional competence.</li>
+            <li>Example: Headers, captions and pictures contents such type of points should be kept in mind.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>State AI Usage</h2>
+        <p>No, I have not used any AI tool for generating ideas or any this however I used them paraphrase some of the points I took from the reports generated by Wave and Google Lighthouse tool when I was critically analyzing the errors in the report. Also, I used to google search engine to search for the information about issues we must discuss, and scenarios we address them in daily life. </p>
+    </section>
+
+    <footer>
+        <h2>References</h2>
+        <ul>
+            <li>World Wide Web Consortium (W3C). (2018). Web Content Accessibility Guidelines (WCAG) 2.1. Available at: https://www.w3.org/TR/WCAG21/ (Accessed: Date).</li>
+            <li>ADA National Network. (2021). What is the Americans with Disabilities Act (ADA)? Available at: https://adata.org/learn-about-ada (Accessed: Date).</li>
+            <li>For description and example of Ethical issue: https://www.geeksforgeeks.org/ethical-issues/ </li>
+        </ul>
+    </footer>
+</body>
+</html>
